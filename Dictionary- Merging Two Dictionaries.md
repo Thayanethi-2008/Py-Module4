@@ -24,5 +24,5 @@ print(dict3)
 ## Output
 <img width="1237" height="247" alt="image" src="https://github.com/user-attachments/assets/acc24657-c495-49ab-991f-387cc099bd56" />
 
-##Result
+## Result
 Thus, the python program is successfully verified.
